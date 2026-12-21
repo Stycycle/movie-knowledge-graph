@@ -1,0 +1,13 @@
+data/*
+!data/raw/
+data/raw/*
+!data/raw/.gitkeep
+.env*
+!.env.example
+.streamlit/secrets.toml
+.venv/
+__pycache__/
+*.py[cod]
+*.zip
+.idea/
+.vscode/
